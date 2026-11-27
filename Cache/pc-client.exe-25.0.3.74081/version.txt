@@ -1,0 +1,8 @@
+[version]
+name-with-version=PaperCut NG 25.0.3 (Build 74081)
+name=PaperCut NG
+version-major=25
+version-minor=0
+version-patch=3
+version-suffix=
+version-build=74081
